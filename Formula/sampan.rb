@@ -1,9 +1,9 @@
 class Sampan < Formula
   desc "Docker and containerd in a Lima VM"
   homepage "https://github.com/alexeyshishin/sampan"
-  url "https://github.com/alexeyshishin/sampan/releases/download/sampan/v0.2.2/sampan-0.2.2-darwin-arm64.tar.gz"
-  version "0.2.2"
-  sha256 "b199a18fcad9cda74e7b020fd2394f6f72cac2f6c809e1a08cecd38296f7a96b"
+  url "https://github.com/alexeyshishin/sampan/releases/download/sampan/v0.3.0/sampan-0.3.0-darwin-arm64.tar.gz"
+  version "0.3.0"
+  sha256 "42e10ff7df1d7c4bbf566198ae471e09b71e04146a1c2a91af8a69946fd077e2"
   license "MIT"
 
   depends_on arch: :arm64
